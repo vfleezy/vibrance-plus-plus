@@ -1,3 +1,5 @@
+![Preview](main.png)
+
 <div align="center">
 
 <img src="assets/logo.png" width="110" alt="Vibrance Plus Plus Logo">
@@ -15,13 +17,19 @@ A lightweight Windows Vibrance & Color Enhancement Utility
 
 </div>
 
-A Windows that sits on top of the desktop instead of inside your GPU driver.
+> **Use at your own risk.** I am not responsible for game bans, account restrictions,
+> errors, damage or any other consequences of using this software. By using Vibrance
+> Plus Plus, you confirm that you accept this and that any ban or problem is your own
+> responsibility — not mine.
+
+A Windows app that sits on top of the desktop instead of inside your GPU driver.
 One profile per game, five sliders, a display map, a glass menu in the tray.
 
 > **Not affiliated** with NVIDIA, AMD, Intel or any other vendor. No driver is read, written or
+> modified.
 
 
-Windows 10 / 11 · .NET 8 · tray app · GPL-3.0
+Windows 10 / 11 · .NET 8 · Lightweight · GPL-3.0
 
 ---
 
@@ -92,7 +100,7 @@ desktop look, or nothing at all when the display is switched off.
 - **The layer is screen-wide.** *Only in front* keeps it tied to the focused game, and *Manage*
   decides which display's recipe is live.
 
-Kill the app and Windows drops the effect immediately. the screen cannot get stuck pink.
+Kill the app and Windows drops the effect immediately. The screen cannot get stuck pink.
 
 ## Languages and themes
 
@@ -111,10 +119,16 @@ GNU General Public License v3.0 — the full text is in this repository (`LICENS
 **Limitations** no liability · no warranty
 **Conditions** keep notices · state changes · disclose source · same license
 
-Forks stay open and notices stay in place. No badges or screenshot strip up top, on purpose: this
-file should look like the app, not like somebody else's README.
+Forks stay open and notices stay in place.
 
 ## Credits
 
 Built by **vFleezy** — [github.com/vfleezy](https://github.com/vfleezy).
 Community: [guns.lol/vfleezy](https://guns.lol/vfleezy).
+
+## Support
+
+Found a bug or a glitch, or have an idea for a feature? Join the vFleezy Discord:
+
+**[Join here](https://discord.gg/fxGwgqunmV)**
+
