@@ -1,0 +1,165 @@
+<UserControl x:Class="VibrancePlusPlus.Presentation.Settings.SettingsView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:t="clr-namespace:VibrancePlusPlus.Localisation"
+             xmlns:ctl="clr-namespace:VibrancePlusPlus.Presentation.Controls"
+             FontFamily="{StaticResource AppFont}"
+             FontSize="12"
+             Foreground="{DynamicResource Ink}">
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto"
+                  HorizontalScrollBarVisibility="Disabled">
+        <StackPanel Margin="26,16,26,20" Width="580" HorizontalAlignment="Center">
+
+            <TextBlock Text="{t:Translate TitleSettings}"
+                       Style="{StaticResource PageTitle}" Margin="0,0,0,12"/>
+
+            <Border Style="{StaticResource Card}" Margin="0,0,0,10">
+                <StackPanel>
+                    <TextBlock Text="{t:Translate HeadOutput}"
+                               Style="{StaticResource GroupLabel}"/>
+                    <ctl:SwitchRow Title="{t:Translate GlobalLabel}"
+                                   Note="{t:Translate GlobalHint}"
+                                   IsChecked="{Binding Prefs.GlobalOn}"/>
+                </StackPanel>
+            </Border>
+
+            <Border Style="{StaticResource Card}" Margin="0,0,0,10">
+                <StackPanel>
+                    <TextBlock Text="{t:Translate HeadAppearance}"
+                               Style="{StaticResource GroupLabel}"/>
+                    <StackPanel Orientation="Horizontal">
+
+                        <Button Command="{Binding Prefs.UseThemeCommand}"
+                                CommandParameter="Night">
+                            <Button.Style>
+                                <Style TargetType="Button" BasedOn="{StaticResource TileChoice}">
+                                    <Style.Triggers>
+                                        <DataTrigger Binding="{Binding Prefs.IsNight}" Value="True">
+                                            <Setter Property="BorderBrush"
+                                                    Value="{DynamicResource Brand}"/>
+                                            <Setter Property="Background"
+                                                    Value="{DynamicResource BrandWash}"/>
+                                            <Setter Property="Foreground"
+                                                    Value="{DynamicResource Ink}"/>
+                                        </DataTrigger>
+                                    </Style.Triggers>
+                                </Style>
+                            </Button.Style>
+                            <StackPanel>
+                                <TextBlock Text="&#xE708;" FontFamily="Segoe MDL2 Assets"
+                                           FontSize="14" HorizontalAlignment="Center"/>
+                                <TextBlock Text="{t:Translate LabelThemeNight}"
+                                           FontSize="10" HorizontalAlignment="Center"
+                                           Margin="0,5,0,0"/>
+                            </StackPanel>
+                        </Button>
+
+                        <Button Command="{Binding Prefs.UseThemeCommand}"
+                                CommandParameter="Day">
+                            <Button.Style>
+                                <Style TargetType="Button" BasedOn="{StaticResource TileChoice}">
+                                    <Style.Triggers>
+                                        <DataTrigger Binding="{Binding Prefs.IsDay}" Value="True">
+                                            <Setter Property="BorderBrush"
+                                                    Value="{DynamicResource Brand}"/>
+                                            <Setter Property="Background"
+                                                    Value="{DynamicResource BrandWash}"/>
+                                            <Setter Property="Foreground"
+                                                    Value="{DynamicResource Ink}"/>
+                                        </DataTrigger>
+                                    </Style.Triggers>
+                                </Style>
+                            </Button.Style>
+                            <StackPanel>
+                                <TextBlock Text="&#xE706;" FontFamily="Segoe MDL2 Assets"
+                                           FontSize="14" HorizontalAlignment="Center"/>
+                                <TextBlock Text="{t:Translate LabelThemeDay}"
+                                           FontSize="10" HorizontalAlignment="Center"
+                                           Margin="0,5,0,0"/>
+                            </StackPanel>
+                        </Button>
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+
+            <Border Style="{StaticResource Card}" Margin="0,0,0,10">
+                <StackPanel>
+                    <TextBlock Text="{t:Translate HeadLanguage}"
+                               Style="{StaticResource GroupLabel}"/>
+                    <ItemsControl ItemsSource="{Binding Prefs.Locales}">
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <Button Style="{StaticResource PickerRow}"
+                                        Command="{Binding DataContext.Prefs.SwapLocaleCommand,
+                                                  RelativeSource={RelativeSource AncestorType=ItemsControl}}"
+                                        CommandParameter="{Binding}">
+                                    <Grid>
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="Auto"/>
+                                            <ColumnDefinition Width="*"/>
+                                        </Grid.ColumnDefinitions>
+                                        <Ellipse Grid.Column="0" Width="7" Height="7"
+                                                 VerticalAlignment="Center"
+                                                 Fill="{DynamicResource Brand}"
+                                                 Margin="0,0,9,0"
+                                                 Visibility="{Binding Selected,
+                                                              Converter={StaticResource ShowIfTrue}}"/>
+                                        <TextBlock Grid.Column="1" Text="{Binding Label}"
+                                                   FontSize="12" VerticalAlignment="Center"/>
+                                    </Grid>
+                                </Button>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                </StackPanel>
+            </Border>
+
+            <Border Style="{StaticResource Card}" Margin="0,0,0,10">
+                <StackPanel>
+                    <TextBlock Text="{t:Translate HeadBehaviour}"
+                               Style="{StaticResource GroupLabel}"/>
+
+                    <ctl:SwitchRow Title="{t:Translate TitlePreview}"
+                                   Note="{t:Translate NotePreview}"
+                                   IsChecked="{Binding Work.PreviewOn}"/>
+
+                    <Border Height="1" Background="{DynamicResource Edge}" Margin="0,11"/>
+
+                    <ctl:SwitchRow Title="{t:Translate TitleAutostart}"
+                                   Note="{t:Translate NoteAutostart}"
+                                   IsChecked="{Binding Prefs.Autostart}"/>
+
+                    <Border Height="1" Background="{DynamicResource Edge}" Margin="0,11"/>
+
+                    <ctl:SwitchRow Title="{t:Translate TitleHidden}"
+                                   Note="{t:Translate NoteHidden}"
+                                   IsChecked="{Binding Prefs.LaunchHidden}"/>
+
+                    <Border Height="1" Background="{DynamicResource Edge}" Margin="0,11"/>
+
+                    <ctl:SwitchRow Title="{t:Translate TitleTray}"
+                                   Note="{t:Translate NoteTray}"
+                                   IsChecked="{Binding Prefs.TrayOnClose}"/>
+                </StackPanel>
+            </Border>
+
+            <Border Style="{StaticResource Card}" Margin="0,0,0,10">
+                <StackPanel>
+                    <TextBlock Text="{t:Translate HeadMaintenance}"
+                               Style="{StaticResource GroupLabel}"/>
+                    <StackPanel Orientation="Horizontal">
+                        <Button Style="{StaticResource OutlineButton}"
+                                Content="{t:Translate ActionOpenFolder}"
+                                Command="{Binding Prefs.OpenFolderCommand}"
+                                Margin="0,0,6,0"/>
+                        <Button Style="{StaticResource OutlineButton}"
+                                Content="{t:Translate ActionReset}"
+                                Command="{Binding Work.ResetCommand}"/>
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>

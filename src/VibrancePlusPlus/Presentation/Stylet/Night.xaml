@@ -1,0 +1,40 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <SolidColorBrush x:Key="Canvas" Color="#000000"/>
+    <SolidColorBrush x:Key="Plane" Color="#08060A"/>
+    <SolidColorBrush x:Key="Tile" Color="#120A10"/>
+    <SolidColorBrush x:Key="TileHover" Color="#1D0F18"/>
+    <SolidColorBrush x:Key="Rail" Color="#2A1622"/>
+
+    <SolidColorBrush x:Key="Edge" Color="#2A1622"/>
+
+    <SolidColorBrush x:Key="Ink" Color="#FFF0F7"/>
+    <SolidColorBrush x:Key="InkSoft" Color="#D99AB8"/>
+    <SolidColorBrush x:Key="InkFaint" Color="#AE7391"/>
+
+    <SolidColorBrush x:Key="Brand" Color="#FF2D91"/>
+    <SolidColorBrush x:Key="BrandAlt" Color="#FF7ABF"/>
+    <SolidColorBrush x:Key="Alarm" Color="#FF1A5E"/>
+    <SolidColorBrush x:Key="Good" Color="#FF9ED0"/>
+    <SolidColorBrush x:Key="Caution" Color="#FFC3DE"/>
+
+    <SolidColorBrush x:Key="CautionWash" Color="#FF2D91" Opacity="0.16"/>
+    <SolidColorBrush x:Key="BrandWash" Color="#FF2D91" Opacity="0.18"/>
+
+    <SolidColorBrush x:Key="OnBrand" Color="#0A0006"/>
+    <SolidColorBrush x:Key="KnobIdle" Color="#7A4A62"/>
+
+
+    <LinearGradientBrush x:Key="ButtonFade" StartPoint="0,0" EndPoint="1,0">
+        <GradientStop Color="#FF5CAD" Offset="0"/>
+        <GradientStop Color="#E5006B" Offset="1"/>
+    </LinearGradientBrush>
+
+    <LinearGradientBrush x:Key="RangeFade" StartPoint="0,0" EndPoint="1,0">
+        <GradientStop Color="#3A1F2C" Offset="0"/>
+        <GradientStop Color="#FF2D91" Offset="0.6"/>
+        <GradientStop Color="#FF9ED0" Offset="1"/>
+    </LinearGradientBrush>
+
+</ResourceDictionary>
