@@ -9,8 +9,9 @@ A lightweight Windows Vibrance & Color Enhancement Utility
 <br>
 
 <a href="https://hiddenswap.com/pay/ukW86z25" target="_blank" rel="noopener">
-<img src="https://hiddenswap.com/pay/ukW86z25/button.svg" alt="Support with Crypto" width="160" height="40">
+<img src="https://hiddenswap.com/pay/ukW86z25/button.svg" alt="Support with Crypto" width="170" height="50">
 </a>
+
 
 </div>
 
