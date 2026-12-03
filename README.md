@@ -1,6 +1,6 @@
-![Preview](main.png)
-
 <div align="center">
+
+**Preview available in /assets/main.png**
 
 <img src="assets/logo.png" width="110" alt="Vibrance Plus Plus Logo">
 
