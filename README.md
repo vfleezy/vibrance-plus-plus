@@ -20,7 +20,7 @@ A lightweight Windows Vibrance & Color Enhancement Utility
 > **Use at your own risk.** I am not responsible for game bans, account restrictions,
 > errors, damage or any other consequences of using this software. By using Vibrance
 > Plus Plus, you confirm that you accept this and that any ban or problem is your own
-> responsibility — not mine.
+> responsibility - not mine.
 
 A Windows app that sits on top of the desktop instead of inside your GPU driver.
 One profile per game, five sliders, a display map, a glass menu in the tray.
@@ -38,7 +38,7 @@ Windows 10 / 11 · .NET 8 · Lightweight · GPL-3.0
 - **Every game gets its own look.** Drop an `.exe` in, tune it, forget it. The profile follows the
   window you are actually looking at, and the desktop drops back to normal when you alt-tab away.
 - **Five sliders, two per row, everything centred on 50.** Intensity, punch, lift, warmth and
-  shade — plus one separate switch that unlocks the 200 % range. 50 always means *unchanged*.
+  shade - plus one separate switch that unlocks the 200 % range. 50 always means *unchanged*.
 - **Displays stay where they are.** *Manage* draws your screens at their real positions, so a
   monitor above or beside another lands exactly there. Click one to give it its own sliders,
   right-click for *Customize Only “name”* or *Disable Custom Vibrance*.
@@ -79,20 +79,20 @@ The master switch and the live status sit in the strip along the bottom.
 
 The app never talks to a graphics card. It asks Windows to multiply the screen through a 5×5 colour
 matrix, rebuilds that matrix whenever a slider moves, and lets the desktop compositor do the actual
-painting — which is why a GeForce, a Radeon and an Intel iGPU all get the same picture out of the
+painting - which is why a GeForce, a Radeon and an Intel iGPU all get the same picture out of the
 same numbers, and why no driver profile is read or written anywhere. A one-second timer watches
 which window is in front; the profile whose executable matches it gets applied, a profile limited
 to "only in front" beating one that runs for the whole session.
 
 The colour transform itself is desktop-wide, so display rules ride on the pointer: the app asks
-Windows which monitor the cursor is on and uses that display's recipe — its own sliders, the shared
+Windows which monitor the cursor is on and uses that display's recipe - its own sliders, the shared
 desktop look, or nothing at all when the display is switched off.
 
 ## Limits
 
 - **Exclusive fullscreen never sees the tint.** Those games draw outside the compositor. Borderless
   or windowed fullscreen fixes it.
-- **Above 100 % bright detail clips** — that is exactly why 200 % is a separate switch and not a
+- **Above 100 % bright detail clips** - that is exactly why 200 % is a separate switch and not a
   longer slider.
 - **HDR screens** change the colour pipeline; the tint can look different or disappear.
 - **Windows Colour Filters** (Settings → Accessibility) use the same API. Leave them off or the two
@@ -106,13 +106,13 @@ Kill the app and Windows drops the effect immediately. The screen cannot get stu
 
 English, Deutsch and Français, switched in Settings without a restart. Packs are plain JSON: copy
 `en.json` into `%AppData%\VibrancePlusPlus\Packs\` to add one, and missing keys fall back to
-English. Both palettes are pink — one dark, one light — and the choice is remembered.
+English. Both palettes are pink - one dark, one light - and the choice is remembered.
 
 Settings live in `%AppData%\VibrancePlusPlus\config.json` as one compact JSON line.
 
 ## License
 
-GNU General Public License v3.0 — the full text is in this repository (`LICENSE`) and at
+GNU General Public License v3.0 - the full text is in this repository (`LICENSE`) and at
 [gnu.org/licenses/gpl-3.0](https://www.gnu.org/licenses/gpl-3.0.html).
 
 **Permissions** commercial use · modification · distribution · patent use · private use
@@ -123,7 +123,7 @@ Forks stay open and notices stay in place.
 
 ## Credits
 
-Built by **vFleezy** — [github.com/vfleezy](https://github.com/vfleezy).
+Built by **vFleezy** - [github.com/vfleezy](https://github.com/vfleezy).
 Community: [guns.lol/vfleezy](https://guns.lol/vfleezy).
 
 ## Support
